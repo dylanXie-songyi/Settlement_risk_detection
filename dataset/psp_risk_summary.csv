@@ -1,0 +1,14 @@
+dimension,dimension_value,total_tx,risk_tx,risk_rate,status_mismatch_cnt,delay_over_sla_cnt,amount_mismatch_cnt,avg_delay_hours,max_delay_hours
+country,FR,5,4,0.8000,0,4,1,94.6000,189
+country,GB,5,2,0.4000,1,1,1,40.7500,90
+country,DE,6,2,0.3333,0,2,0,70.5000,141
+country,JP,3,2,0.6667,2,1,1,23.0000,23
+country,US,8,0,0.0000,0,0,0,26.2500,45
+country,SG,3,0,0.0000,0,0,0,37.0000,45
+currency,EUR,11,6,0.5455,0,6,1,81.4545,189
+currency,GBP,5,2,0.4000,1,1,1,40.7500,90
+currency,JPY,3,2,0.6667,2,1,1,23.0000,23
+currency,USD,11,0,0.0000,0,0,0,29.1818,45
+psp,PSP_B,11,7,0.6364,2,6,2,81.4444,189
+psp,PSP_C,7,2,0.2857,0,2,0,55.0000,91
+psp,PSP_A,12,1,0.0833,1,0,1,25.9091,47
